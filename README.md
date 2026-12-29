@@ -56,6 +56,8 @@
 
 **Other projects**
 
+- 🖼️ [Vistra](https://github.com/MuriloMoretto/Vistra): Android app that finds duplicate photos and organizes your gallery, with TypeScript and React Native. Solo project, in development.
+- 🎵 [Music Genre Classifier](https://github.com/MuriloMoretto/Classificador_Musicas_IA): machine learning model that predicts a song's genre from its lyrics, with Python.
 - 🏋️ [GIEF](https://github.com/MuriloMoretto/GIEF---Guia-Interativo-de-Exerc-cios-F-sicos): virtual reality guide to physical exercises.
 
 ---
