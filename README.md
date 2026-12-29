@@ -1,8 +1,8 @@
-<h1 align="center">Olá, eu sou o Murilo Moretto 👋</h1>
+<h1 align="center">Hi, I'm Murilo Moretto!</h1>
 
 <p align="center">
-  Estudante do último ano de <strong>Ciência da Computação</strong> no UNISAGRADO, em Bauru, SP.<br>
-  Desenvolvo com <strong>Python, SQL e TypeScript</strong> e busco <strong>estágio em back-end ou dados</strong>.
+  Computer Science student at UNISAGRADO, in Bauru, SP, Brazil.<br>
+  I work with <strong>Python, SQL and TypeScript</strong> in back-end and data projects.
 </p>
 
 ---
