@@ -2,7 +2,7 @@
 
 <p align="center">
   Computer Science student at UNISAGRADO, in Bauru, SP, Brazil.<br>
-  I work with <strong>Python, SQL and TypeScript</strong> in back-end and data projects.
+  I build <strong>back-end and data projects</strong> with <strong>Python, FastAPI, SQL and Pandas</strong>, and <strong>mobile apps</strong> with <strong>TypeScript and React Native</strong>.
 </p>
 
 ---
