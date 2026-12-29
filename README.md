@@ -68,10 +68,10 @@
   <img src="https://skillicons.dev/icons?i=python,fastapi,mysql,postgresql,sqlite,ts,react,js,html,flutter,dart,cs,git" alt="Icons of the technologies listed below">
 </p>
 
-- **Back-end and databases:** Python, FastAPI, SQL, MySQL, PostgreSQL and SQLite
+- **Back-end and databases:** Python, FastAPI, SQLAlchemy, SQL, MySQL, PostgreSQL and SQLite
 - **Mobile and web:** TypeScript, React Native, Flutter, Dart, JavaScript and HTML
-- **Data:** Pandas, NumPy, Matplotlib and Seaborn
-- **Other:** C#, Git and GitHub
+- **Data:** Pandas, NumPy, Matplotlib, Seaborn and scikit-learn
+- **Other:** C#, Git, GitHub and GitHub Actions
 
 ---
 
