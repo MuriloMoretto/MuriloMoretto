@@ -7,61 +7,73 @@
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>📦 CDMM System</h3>
-      <p>Sistema de gestão de estoque, feito em grupo. Fui o principal desenvolvedor, com foco no banco de dados, nas regras de negócio e nos relatórios em SQL.</p>
+      <p>Inventory management system, built as a group project. I was the main developer, focusing on the database, business rules and SQL reports.</p>
       <p><strong>Python • MySQL</strong></p>
-      <a href="https://github.com/MuriloMoretto/CDMM_System">🔗 Ver projeto</a>
+      <a href="https://github.com/MuriloMoretto/CDMM_System">🔗 View project</a>
     </td>
     <td width="50%" valign="top">
       <h3>📅 Muvora</h3>
-      <p>Agenda com lembretes para Android, que funciona sem internet. Projeto individual, na versão 1.0.</p>
+      <p>Android planner with reminders that works offline. Solo project, currently at version 1.0.</p>
       <p><strong>TypeScript • React Native • SQLite</strong></p>
-      <a href="https://github.com/MuriloMoretto/Muvora">🔗 Ver projeto</a>
+      <a href="https://github.com/MuriloMoretto/Muvora">🔗 View project</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 Nexa Mind</h3>
-      <p>Plataforma de estudos com IA, feita em grupo. Atuei no back-end: rotas, schemas e serviços da API.</p>
+      <p>AI-powered study platform, built as a group project. I worked on the back-end: API routes, schemas and services.</p>
       <p><strong>Python • FastAPI • PostgreSQL</strong></p>
-      <a href="https://github.com/MuriloMoretto/Nexa_mind">🔗 Ver projeto</a>
+      <a href="https://github.com/MuriloMoretto/Nexa_mind">🔗 View project</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔎 Análise de fraudes bancárias</h3>
-      <p>Análise exploratória de 284.807 transações: qualidade dos dados, valores atípicos e correlações.</p>
+      <h3>🔎 Bank Fraud Analysis</h3>
+      <p>Exploratory analysis of 284,807 transactions, covering data quality, outliers and correlations.</p>
       <p><strong>Python • Pandas • Seaborn</strong></p>
-      <a href="https://github.com/MuriloMoretto/bank-fraud-detection-dio-project">🔗 Ver projeto</a>
+      <a href="https://github.com/MuriloMoretto/bank-fraud-detection-dio-project">🔗 View project</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🦁 Zoo Bauru</h3>
+      <p>Interactive map of the Bauru Zoo for Android, with animal profiles, photos and sounds. Group project.</p>
+      <p><strong>Flutter • Dart</strong></p>
+      <a href="https://github.com/MuriloMoretto/Aplicativo_ZooBauru">🔗 View project</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧮 NumCalc</h3>
+      <p>Mobile app that solves numerical methods and shows each iteration of the iterative ones. Group project.</p>
+      <p><strong>TypeScript • React Native • Expo</strong></p>
+      <a href="https://github.com/MuriloMoretto/NumCalc">🔗 View project</a>
     </td>
   </tr>
 </table>
 
-**Outros projetos**
+**Other projects**
 
-- 🧮 [NumCalc](https://github.com/MuriloMoretto/NumCalc): métodos numéricos no celular, com React Native.
-- 🦁 [Zoo Bauru](https://github.com/MuriloMoretto/Aplicativo_ZooBauru): mapa interativo do zoológico, com Flutter.
-- 🏋️ [GIEF](https://github.com/MuriloMoretto/GIEF---Guia-Interativo-de-Exerc-cios-F-sicos): guia de exercícios físicos em realidade virtual.
+- 🏋️ [GIEF](https://github.com/MuriloMoretto/GIEF---Guia-Interativo-de-Exerc-cios-F-sicos): virtual reality guide to physical exercises.
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,mysql,postgresql,sqlite,ts,react,js,html,flutter,dart,cs,git" alt="Ícones das tecnologias listadas abaixo">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,mysql,postgresql,sqlite,ts,react,js,html,flutter,dart,cs,git" alt="Icons of the technologies listed below">
 </p>
 
-- **Back-end e bancos de dados:** Python, FastAPI, SQL, MySQL, PostgreSQL e SQLite
-- **Mobile e web:** TypeScript, React Native, Flutter, Dart, JavaScript e HTML
-- **Dados:** Pandas, NumPy, Matplotlib e Seaborn
-- **Outros:** C#, Git e GitHub
+- **Back-end and databases:** Python, FastAPI, SQL, MySQL, PostgreSQL and SQLite
+- **Mobile and web:** TypeScript, React Native, Flutter, Dart, JavaScript and HTML
+- **Data:** Pandas, NumPy, Matplotlib and Seaborn
+- **Other:** C#, Git and GitHub
 
 ---
 
-## 📫 Contato
+## 📫 Contact
 
 <p align="center">
   📧 <a href="mailto:murilomoretto21@gmail.com">murilomoretto21@gmail.com</a>
